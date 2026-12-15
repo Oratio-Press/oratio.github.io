@@ -98,23 +98,78 @@
   </main>
 
   <footer class="site-footer">
-    <div class="site-footer__inner">
-      <div class="site-footer__brand">
-        <img src="/assets/img/oratio_logo.svg" alt="" width="44" height="44">
-        <div>
-          <p class="site-footer__name">Oratio Prayer App</p>
-          <p>{{ site.tagline }}</p>
+  <div class="site-footer__inner">
+    <div class="site-footer__brand">
+      <img
+        src="/assets/img/oratio_logo.svg"
+        alt=""
+        width="44"
+        height="44"
+      >
+
+      <div>
+        <p class="site-footer__name">Oratio Prayer App</p>
+        <p>{{ site.tagline }}</p>
+
+        <div class="site-footer__social" aria-label="Follow Oratio">
+          <span class="site-footer__social-label">Follow Oratio</span>
+
+          <a
+            class="social-link"
+            href="https://www.facebook.com/people/Oratio-Prayer-App/61596583333304/"
+            target="_blank"
+            rel="me noopener noreferrer"
+            aria-label="Oratio Prayer App on Facebook"
+          >
+            <svg
+              class="social-icon"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path
+                fill="currentColor"
+                d="M13.5 21v-8h2.75l.4-3H13.5V8.08c0-.87.24-1.46 1.5-1.46h1.75V3.94c-.3-.04-1.33-.13-2.53-.13-2.5 0-4.2 1.53-4.2 4.34V10H7.2v3h2.82v8h3.48Z"
+              />
+            </svg>
+          </a>
+
+          <a
+            class="social-link"
+            href="https://x.com/OratioPrayer"
+            target="_blank"
+            rel="me noopener noreferrer"
+            aria-label="Oratio Prayer on X"
+          >
+            <svg
+              class="social-icon"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path
+                fill="currentColor"
+                d="M18.9 2H22l-6.77 7.74L23.2 22h-6.24l-4.89-6.39L6.48 22H3.36l7.24-8.28L3 2h6.4l4.42 5.84L18.9 2Zm-1.1 17.8h1.73L8.48 4.08H6.62L17.8 19.8Z"
+              />
+            </svg>
+          </a>
         </div>
       </div>
-      <nav class="site-footer__nav" aria-label="Footer">
-        {%- for item in site.nav offset: 1 %}
-        <a href="{{ item.url }}">{{ item.title }}</a>
-        {%- endfor %}
-        <a href="/privacy.html">Privacy</a>
-        <a href="{{ site.launch_list }}">Join the launch list</a>
-      </nav>
-      <p class="site-footer__legal">© {{ site.time | date: "%Y" }} Oratio Press LLC · App developed by <a href="https://hallowedgains.com">Hallowed Gains LLC</a></p>
     </div>
-  </footer>
+
+    <nav class="site-footer__nav" aria-label="Footer">
+      {%- for item in site.nav offset: 1 %}
+      <a href="{{ item.url }}">{{ item.title }}</a>
+      {%- endfor %}
+      <a href="/privacy.html">Privacy</a>
+      <a href="{{ site.launch_list }}">Join the launch list</a>
+    </nav>
+
+    <p class="site-footer__legal">
+      © {{ site.time | date: "%Y" }} Oratio Press LLC · App developed by
+      <a href="https://hallowedgains.com">Hallowed Gains LLC</a>
+    </p>
+  </div>
+</footer>
 </body>
 </html>
