@@ -4,7 +4,7 @@ description: How the Oratio prayer app and oratioprayer.com handle your informat
 hero:
   kicker: Oratio Prayer App
   lead: Your prayers are your own. Oratio keeps them on your phone, and asks for nothing it does not need.
-  note: "Last updated: November 25, 2026"
+  note: "Last updated: December 15, 2026"
 ---
 
 <section class="section prose">
@@ -36,16 +36,19 @@ hero:
 <li>An office was started or completed, with the office (for example, Compline) and the Prayer Form number.</li>
 <li>A Prayer Form was chosen, with the Form numbers and where it was chosen (onboarding, the Prayer Forms screen, or an invitation on Home).</li>
 <li>Home showed an invitation to a deeper Prayer Form, and whether it was accepted or put off.</li>
+<li>The Premium sheet was opened, with the Prayer Form number it was opened from.</li>
+<li>A purchase was completed, with which product it was (Premium, or a Support Oratio gift and its amount). Nothing about the payment is sent.</li>
 </ul>
 <p>With these events, Google Analytics also records standard technical information: a random identifier for this installation of the app, the device model, operating system and its version, the app's version, your approximate region (country or city, from your IP address), and when and how often the app is used. It never receives your name, your email address, the text of any prayer or reading, or anything you type. The app does not collect your device's advertising identifier.</p>
 
 <h2>Crash reports</h2>
 <p>If the app stops working, it can send a technical report through <strong>Firebase Crashlytics</strong> so we can find and fix the problem. A report contains the error and where in the app's code it happened, the device model, operating system and its version, the app's version, the time of the crash, and a random identifier for this installation. It contains no prayer text and nothing you have typed. This is on by default, and you can turn it off with <strong>Profile → Privacy → Send crash reports</strong>; turning it off also deletes any reports that have not yet been sent.</p>
+<p>Under the same switch, the app also sends a short report when signing in fails for a reason it cannot explain (the error's code, with any email address removed), or when a recording cannot be played. These contain nothing more than a crash report does.</p>
 
 <h2>Optional account and sync</h2>
 <p>An account is never required. If you choose to create one, so that your prayer records follow you to another device:</p>
 <ul>
-<li><strong>Signing in</strong> uses <strong>Firebase Authentication</strong>. With an email and password, we keep your email address; your password is held by Firebase in protected (hashed) form, and we never see it. If you continue with Google, Google shares your email address with Firebase, and may also share the name and profile picture of your Google account; Oratio uses only your email address.</li>
+<li><strong>Signing in</strong> uses <strong>Firebase Authentication</strong>. With an email and password, we keep your email address; your password is held by Firebase in protected (hashed) form, and we never see it. On Android and the web, where you can also continue with Google, Google shares your email address with Firebase, and may also share the name and profile picture of your Google account; Oratio uses only your email address.</li>
 <li><strong>Sync</strong> is off until you turn on <strong>Sync prayer records</strong> in Profile. While it is on, your prayer records (which office, which Prayer Form, the day, and the time) are kept with your account in <strong>Cloud Firestore</strong>, a Google Cloud database in the United States, and copied to the devices where you sign in. Nothing else is synced: not your settings, not your reminders, and never any prayer text.</li>
 <li>Only you can read your synced records: our database rules allow each signed-in account to read and write its own records and nothing else.</li>
 <li><strong>Signing out</strong> keeps your records on your phone.</li>
@@ -60,12 +63,13 @@ hero:
 <p>The app downloads some things it does not ship with: the recordings of the offices and hymns, from <strong>Firebase Cloud Storage</strong>, and occasional updates to its explanations and Library articles, from Cloud Firestore. These downloads send nothing about you: no account, no prayer records, and no settings. Like any request to a web server, they reveal your phone's IP address to Google, which may log it to keep the service secure. Each recording is kept on your phone once downloaded; on Wi-Fi, the app may download the recordings of the next two weeks ahead. Deleting the app deletes them.</p>
 
 <h2>Sending feedback</h2>
-<p><strong>Profile → About → Send feedback</strong> starts an email to <a href="mailto:info@oratiopress.com">info@oratiopress.com</a> in your own email app, with the app's version and your phone's system on its last line. Nothing is sent until you send it, and you can change or remove anything first. We use what you write only to answer you and to improve the app.</p>
+<p><strong>Profile → About → Send feedback</strong> opens a short form on <strong>Google Forms</strong> in your browser. It asks for your message, and for your email address only if you would like a reply; the app fills in its version and your phone's system (for example, “Oratio 0.79.0, iOS”), which you can change or remove. Nothing is sent until you press Submit, and the form does not ask you to sign in.</p>
+<p>Each answer is emailed to <a href="mailto:info@oratiopress.com">info@oratiopress.com</a>, and Google Forms also keeps it with the form's other answers. The form is run for us by Hallowed Gains LLC, the app's developer, in its Google account. We use what you write only to answer you and to improve the app. You can also write to us directly at the same address.</p>
 
 <h2>How we use information</h2>
 <p>We use the information above only to provide the app's features you ask for (such as sync), to understand how the app is used so we can improve it, and to find and fix problems. We do not use it for advertising, we do not sell it, and we do not share it with anyone except:</p>
 <ul>
-<li><strong>Our service providers</strong>: Google LLC provides Firebase (Analytics, Crashlytics, Authentication, Cloud Firestore, and Cloud Storage) and processes this information on our behalf. You can read how Google handles it in the <a href="https://firebase.google.com/support/privacy">Firebase privacy and security information</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+<li><strong>Our service providers</strong>: Google LLC provides Firebase (Analytics, Crashlytics, Authentication, Cloud Firestore, and Cloud Storage) and processes this information on our behalf. Google Forms receives what you send with Send feedback. You can read how Google handles it in the <a href="https://firebase.google.com/support/privacy">Firebase privacy and security information</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
 <li><strong>When the law requires it</strong>, for example to answer a valid legal request, or to protect the rights and safety of our users or others.</li>
 </ul>
 <p>Apple and Google provide the app stores you download Oratio from, and handle its purchases, under their own privacy policies.</p>
@@ -76,7 +80,7 @@ hero:
 <li><strong>Crash reports</strong> are kept by Crashlytics for about 90 days.</li>
 <li><strong>Your account and synced records</strong> are kept until you delete your account or ask us to delete it.</li>
 <li><strong>A complimentary Premium entry</strong> is kept until the access ends or you ask us to remove it.</li>
-<li><strong>Feedback emails</strong> are kept in our email for as long as we need them to answer you and improve the app.</li>
+<li><strong>Feedback</strong> is kept in our email, and with the form's answers, for as long as we need it to answer you and improve the app.</li>
 </ul>
 
 <h2>Your choices and rights</h2>
