@@ -295,3 +295,45 @@ blockquote {
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
 }
+
+/* Social links in the global footer. */
+.site-footer__social {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.site-footer__social-label {
+  margin-right: 4px;
+  color: #E3E8EE;
+  font-size: 0.85rem;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(227, 232, 238, 0.55);
+  border-radius: 4px;
+  color: #E3E8EE;
+  text-decoration: none;
+}
+
+.social-link:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.social-link:focus-visible {
+  color: var(--gold);
+}
+
+.social-icon {
+  width: 20px;
+  height: 20px;
+}
