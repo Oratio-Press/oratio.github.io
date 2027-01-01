@@ -4,7 +4,7 @@ description: How the Oratio prayer app and oratioprayer.com handle your informat
 hero:
   kicker: Oratio Prayer App
   lead: Your prayers are your own. Oratio keeps them on your phone, and asks for nothing it does not need.
-  note: "Last updated: December 15, 2026"
+  note: "Last updated: January 1, 2027"
 ---
 
 <section class="section prose">
@@ -59,6 +59,9 @@ hero:
 <p>Premium, and the optional <strong>Support Oratio</strong> gifts, are bought through <strong>Google Play</strong> (and, on iPhone, the <strong>App Store</strong>), under the store's own terms and privacy policy. The store handles the payment; Oratio Press never receives your card or payment details. The store tells the app on your phone what this store account has bought, and the app checks that on your phone; we keep no list of who has bought what. Like every developer, Oratio Press receives the store's order reports (such as the order number, the product, the price, the date, and the country), which we use only for our accounts and to handle refunds. A gift unlocks nothing, and is never counted as Premium.</p>
 <p>If Oratio Press gives you <strong>complimentary Premium</strong> (for example, as a reviewer or tester), your email address is kept on a list in Cloud Firestore, so that the app can recognize it when you sign in with that address. Only an account signed in with that verified address can read its entry. It is removed when the complimentary access ends, or when you ask us.</p>
 
+<h2>Trying unfinished translations</h2>
+<p>If Oratio Press invites you to try a <strong>translation of the app that is not finished yet</strong>, your email address is kept on a list in Cloud Firestore, with a short note of who you are (for example, “reads Spanish”), so that the app can offer you that language when you sign in with that address. Only Oratio Press's administrators, and an account signed in with that verified address, can read your entry. It is removed when your part in the testing ends, or when you ask us.</p>
+
 <h2>Recordings and updates the app downloads</h2>
 <p>The app downloads some things it does not ship with: the recordings of the offices and hymns, from <strong>Firebase Cloud Storage</strong>, and occasional updates to its explanations and Library articles, from Cloud Firestore. These downloads send nothing about you: no account, no prayer records, and no settings. Like any request to a web server, they reveal your phone's IP address to Google, which may log it to keep the service secure. Each recording is kept on your phone once downloaded; on Wi-Fi, the app may download the recordings of the next two weeks ahead. Deleting the app deletes them.</p>
 
@@ -80,6 +83,7 @@ hero:
 <li><strong>Crash reports</strong> are kept by Crashlytics for about 90 days.</li>
 <li><strong>Your account and synced records</strong> are kept until you delete your account or ask us to delete it.</li>
 <li><strong>A complimentary Premium entry</strong> is kept until the access ends or you ask us to remove it.</li>
+<li><strong>An entry for trying unfinished translations</strong> is kept until your part in the testing ends or you ask us to remove it.</li>
 <li><strong>Feedback</strong> is kept in our email, and with the form's answers, for as long as we need it to answer you and improve the app.</li>
 </ul>
 
