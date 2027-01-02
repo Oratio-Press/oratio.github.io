@@ -23,8 +23,8 @@ hero:
 <h2>Information that stays on your phone</h2>
 <p>Oratio is built to work offline. It stores the following on your device only, and does not send it to us:</p>
 <ul>
-<li><strong>Your settings</strong>: your Prayer Form, Bible translation, language, appearance, your place in a Bible reading plan, and similar choices.</li>
-<li><strong>Your prayer records</strong>: which office you prayed, in which Prayer Form, on which day and at what time.</li>
+<li><strong>Your settings</strong>: your Prayer Routine, Bible translation, language, appearance, your place in a Bible reading plan, and similar choices.</li>
+<li><strong>Your prayer records</strong>: which office you prayed, in which Prayer Routine, on which day and at what time.</li>
 <li><strong>Your reminders</strong>: the times you chose. Reminders are scheduled on your phone as local notifications; no reminder is sent from a server, and we do not receive them.</li>
 </ul>
 <p>Uninstalling the app, or clearing its data, deletes this information from your phone. If you have turned on sync, see “Optional account and sync” below.</p>
@@ -33,10 +33,10 @@ hero:
 <p>To learn which parts of the app are used, so we can improve it, the app can send usage statistics through <strong>Google Analytics for Firebase</strong>. This is on by default, and you can turn it off at any time with <strong>Profile → Privacy → Share usage statistics</strong>. Nothing is sent until the app has read your choice.</p>
 <p>The app reports only these events:</p>
 <ul>
-<li>An office was started or completed, with the office (for example, Compline) and the Prayer Form number.</li>
-<li>A Prayer Form was chosen, with the Form numbers and where it was chosen (onboarding, the Prayer Forms screen, or an invitation on Home).</li>
-<li>Home showed an invitation to a deeper Prayer Form, and whether it was accepted or put off.</li>
-<li>The Premium sheet was opened, with the Prayer Form number it was opened from.</li>
+<li>An office was started or completed, with the office (for example, Compline) and the Prayer Routine number.</li>
+<li>A Prayer Routine was chosen, with the Routine numbers and where it was chosen (onboarding, the Prayer Routines screen, or an invitation on Home).</li>
+<li>Home showed an invitation to a deeper Prayer Routine, and whether it was accepted or put off.</li>
+<li>The Premium sheet was opened, with the Prayer Routine number it was opened from.</li>
 <li>A purchase was completed, with which product it was (Premium, or a Support Oratio gift and its amount). Nothing about the payment is sent.</li>
 </ul>
 <p>With these events, Google Analytics also records standard technical information: a random identifier for this installation of the app, the device model, operating system and its version, the app's version, your approximate region (country or city, from your IP address), and when and how often the app is used. It never receives your name, your email address, the text of any prayer or reading, or anything you type. The app does not collect your device's advertising identifier.</p>
@@ -49,7 +49,7 @@ hero:
 <p>An account is never required. If you choose to create one, so that your prayer records follow you to another device:</p>
 <ul>
 <li><strong>Signing in</strong> uses <strong>Firebase Authentication</strong>. With an email and password, we keep your email address; your password is held by Firebase in protected (hashed) form, and we never see it. On Android and the web, where you can also continue with Google, Google shares your email address with Firebase, and may also share the name and profile picture of your Google account; Oratio uses only your email address.</li>
-<li><strong>Sync</strong> is off until you turn on <strong>Sync prayer records</strong> in Profile. While it is on, your prayer records (which office, which Prayer Form, the day, and the time) are kept with your account in <strong>Cloud Firestore</strong>, a Google Cloud database in the United States, and copied to the devices where you sign in. Nothing else is synced: not your settings, not your reminders, and never any prayer text.</li>
+<li><strong>Sync</strong> is off until you turn on <strong>Sync prayer records</strong> in Profile. While it is on, your prayer records (which office, which Prayer Routine, the day, and the time) are kept with your account in <strong>Cloud Firestore</strong>, a Google Cloud database in the United States, and copied to the devices where you sign in. Nothing else is synced: not your settings, not your reminders, and never any prayer text.</li>
 <li>Only you can read your synced records: our database rules allow each signed-in account to read and write its own records and nothing else.</li>
 <li><strong>Signing out</strong> keeps your records on your phone.</li>
 <li><strong>Deleting your account</strong>, from <strong>Profile → Delete account</strong>, deletes the records kept with it and then the account itself, including your email address. The records already on your phone stay there.</li>
